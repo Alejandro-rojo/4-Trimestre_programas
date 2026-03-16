@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nota Mixta - VAULT
+    </title>
+    <link rel="stylesheet" href="css/Estilos_Mixtos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="contenedor-boveda">
+        <header>
+            <h1>Nota Mixta<span>VAULT</span></h1>
+            <p>Almacenamiento Seguro en PostgreSQL</p>
+        </header>
+
+        <div class="panel-cyber">
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-info">
+                    <span class="icon">🦕UwU🦖</span>
+                    <p>Arrastra archivos o haz clic aquí</p>
+                    <input type="file" id="archivo-input" hidden>
+                </div>
+            </div>
+
+            <div class="formulario-meta">
+                <div class="input-glow">
+                    <label>NOMBRE DEL ARCHIVO</label>
+                    <input type="text" id="nombre-archivo" placeholder="Ej: Reporte_Confidencial">
+                </div>
+
+                <div class="input-glow">
+                    <label>DESCRIPCIÓN</label>
+                    <textarea id="descripcion-archivo" rows="3" placeholder="¿De qué trata este archivo?"></textarea>
+                </div>
+
+                <div class="info-archivo" id="infoArchivo">
+                    <p>Archivo seleccionado: <span id="nombre-real">Ninguno</span></p>
+                    <p>Tamaño: <span id="tamano-archivo">-</span></p>
+                </div>
+
+                <button onclick="subirALaNube()" id="btnUpload">INICIAR CARGA CUÁNTICA🐔🤚</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/Logica-Mixta.js"></script>
+</body>
+</html>
